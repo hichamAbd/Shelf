@@ -66,6 +66,13 @@ export const apps = [
     icon: "dawnline.svg",
   },
   {
+    name: "Bezel",
+    what: "A launcher for your Samsung TV — inputs, apps and settings on one screen.",
+    kind: "Web",
+    url: "https://hichamabd.github.io/Bezel/",
+    icon: "bezel.svg",
+  },
+  {
     name: "Zikr Ring",
     what: "The ring companion as an Android app.",
     kind: "Android",
