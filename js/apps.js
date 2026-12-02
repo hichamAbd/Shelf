@@ -73,6 +73,13 @@ export const apps = [
     icon: "bezel.svg",
   },
   {
+    name: "Gamelle",
+    what: "Plan the week's meals; the shopping list and leftovers follow.",
+    kind: "Web",
+    url: "https://hichamabd.github.io/Gamelle/",
+    icon: "gamelle.svg",
+  },
+  {
     name: "Zikr Ring",
     what: "The ring companion as an Android app.",
     kind: "Android",
