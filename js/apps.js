@@ -80,6 +80,13 @@ export const apps = [
     icon: "gamelle.svg",
   },
   {
+    name: "Scan Facile",
+    what: "A simpler scanner in French: one photo, straightened, ready to send.",
+    kind: "Web",
+    url: "https://hichamabd.github.io/ScanFacile/",
+    icon: "scan-facile.svg",
+  },
+  {
     name: "Zikr Ring",
     what: "The ring companion as an Android app.",
     kind: "Android",
