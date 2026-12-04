@@ -94,6 +94,13 @@ export const apps = [
     icon: "grimpette.svg",
   },
   {
+    name: "Penon",
+    what: "Plans a sailing trip from the wind: route, compass headings and sail settings.",
+    kind: "Web",
+    url: "https://hichamabd.github.io/Penon/",
+    icon: "penon.svg",
+  },
+  {
     name: "Zikr Ring",
     what: "The ring companion as an Android app.",
     kind: "Android",

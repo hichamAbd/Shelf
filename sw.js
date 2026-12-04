@@ -2,7 +2,7 @@
 // at once; the saved copy is used when there is no connection.
 // The cache name starts with "shelf-" because every app on this web
 // address shares the same browser storage.
-const CACHE = "shelf-v10";
+const CACHE = "shelf-v11";
 
 const FILES = [
   "./",
@@ -28,6 +28,7 @@ const FILES = [
   "icons/apps/gamelle.svg",
   "icons/apps/scan-facile.svg",
   "icons/apps/grimpette.svg",
+  "icons/apps/penon.svg",
 ];
 
 self.addEventListener("install", (event) => {
