@@ -87,6 +87,13 @@ export const apps = [
     icon: "scan-facile.svg",
   },
   {
+    name: "Grimpette",
+    what: "A cute climbing game for kids, in French: dodge the croissants, ring the bell.",
+    kind: "Web",
+    url: "https://hichamabd.github.io/Grimpette/",
+    icon: "grimpette.svg",
+  },
+  {
     name: "Zikr Ring",
     what: "The ring companion as an Android app.",
     kind: "Android",
