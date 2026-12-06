@@ -101,6 +101,13 @@ export const apps = [
     icon: "penon.svg",
   },
   {
+    name: "QRed",
+    what: "Reads any QR code or barcode from a photo: the text to copy, with tappable links.",
+    kind: "Web",
+    url: "https://hichamabd.github.io/QRed/",
+    icon: "qred.svg",
+  },
+  {
     name: "Zikr Ring",
     what: "The ring companion as an Android app.",
     kind: "Android",
