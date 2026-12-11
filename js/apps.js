@@ -108,6 +108,13 @@ export const apps = [
     icon: "qred.svg",
   },
   {
+    name: "Ninety",
+    what: "Tonight's bedtime in whole sleep cycles, and the steps before it.",
+    kind: "Web",
+    url: "https://hichamabd.github.io/Ninety/",
+    icon: "ninety.svg",
+  },
+  {
     name: "Zikr Ring",
     what: "The ring companion as an Android app.",
     kind: "Android",
