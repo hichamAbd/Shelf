@@ -115,6 +115,13 @@ export const apps = [
     icon: "ninety.svg",
   },
   {
+    name: "Squawk",
+    what: "Your flights, a live map of planes and airport boards.",
+    kind: "Web",
+    url: "https://hichamabd.github.io/Squawk/",
+    icon: "squawk.svg",
+  },
+  {
     name: "Zikr Ring",
     what: "The ring companion as an Android app.",
     kind: "Android",
