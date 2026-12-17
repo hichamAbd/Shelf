@@ -122,6 +122,13 @@ export const apps = [
     icon: "squawk.svg",
   },
   {
+    name: "Décote",
+    what: "Redoes your French income tax step by step, and checks it against your tax notice.",
+    kind: "Web",
+    url: "https://hichamabd.github.io/Decote/",
+    icon: "decote.svg",
+  },
+  {
     name: "Zikr Ring",
     what: "The ring companion as an Android app.",
     kind: "Android",
