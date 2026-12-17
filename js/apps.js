@@ -25,7 +25,7 @@ export const apps = [
   },
   {
     name: "Stripper",
-    what: "Removes location and hidden data from photos before you share them.",
+    what: "Shows, then removes, the location and hidden data in your photos before you share them.",
     kind: "Web",
     url: "https://hichamabd.github.io/Stripper/",
     icon: "stripper.svg",
