@@ -149,4 +149,11 @@ export const apps = [
     url: "https://github.com/hichamAbd/Calque/releases/latest",
     icon: "calque.svg",
   },
+  {
+    name: "Pelican",
+    what: "Sends photos and files from your iPhone straight to your PC, encrypted.",
+    kind: "Windows",
+    url: "https://github.com/hichamAbd/Pelican/releases/latest",
+    icon: "pelican.svg",
+  },
 ];
