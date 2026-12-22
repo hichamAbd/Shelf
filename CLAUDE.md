@@ -2,7 +2,7 @@
 
 ## What it is
 
-A home page that lists the owner's own apps. One line per app: icon, name, one sentence, and a tag (Web or Android). Tapping a line opens the app or its download. It remembers nothing.
+A home page that lists the owner's own apps. One line per app: icon, name, one sentence, and a tag (Web, Android or Windows). Tapping a line opens the app or its download. It remembers nothing.
 
 The owner is not a developer and works from an iPhone. Write to him in short, plain messages.
 
@@ -10,7 +10,7 @@ The owner is not a developer and works from an iPhone. Write to him in short, pl
 
 - Look: "Contents page". Cool white, deep ink, one violet accent. A plank under the title with three objects standing on it is the one decorative element; keep everything else quiet.
 - Name: Shelf. Language: English.
-- Order: web apps first, Android downloads last.
+- Order: web apps first, Android and Windows downloads last.
 - The list lives in `js/apps.js`. The owner asks a session to add an app; there is no editing on the page.
 
 ## To add an app

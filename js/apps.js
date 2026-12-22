@@ -1,5 +1,5 @@
 // The list shown on Shelf. To add an app, add one entry here.
-// kind is "Web" (opens in the browser) or "Android" (opens a download).
+// kind is "Web" (opens in the browser) "Android" or "Windows" (both open a download).
 // icon is a file in icons/apps/.
 export const apps = [
   {
@@ -141,5 +141,12 @@ export const apps = [
     kind: "Android",
     url: "https://github.com/hichamAbd/ReelRiot/raw/main/release/ReelRiotVegas.apk",
     icon: "reel-riot.png",
+  },
+  {
+    name: "Calque",
+    what: "Explains radiology reports in French and shows what changed, offline on a PC.",
+    kind: "Windows",
+    url: "https://github.com/hichamAbd/Calque/releases/latest",
+    icon: "calque.svg",
   },
 ];
