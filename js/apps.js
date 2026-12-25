@@ -130,6 +130,13 @@ export const apps = [
     icon: "decote.svg",
   },
   {
+    name: "Pelican",
+    what: "Shares texts and files between your devices, through your home server.",
+    kind: "Web",
+    url: "https://hichamabd.github.io/Pelican/",
+    icon: "pelican.svg",
+  },
+  {
     name: "Zikr Ring",
     what: "The ring companion as an Android app.",
     kind: "Android",
@@ -156,12 +163,5 @@ export const apps = [
     kind: "Windows",
     url: "https://github.com/hichamAbd/Calque/releases/latest",
     icon: "calque.svg",
-  },
-  {
-    name: "Pelican",
-    what: "Sends photos and files from your iPhone straight to your PC, encrypted.",
-    kind: "Windows",
-    url: "https://github.com/hichamAbd/Pelican/releases/latest",
-    icon: "pelican.svg",
   },
 ];
