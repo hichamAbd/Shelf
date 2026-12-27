@@ -67,13 +67,6 @@ export const apps = [
     icon: "bezel.svg",
   },
   {
-    name: "Gamelle",
-    what: "Plan the week's meals; the shopping list and leftovers follow.",
-    kind: "Web",
-    url: "https://hichamabd.github.io/Gamelle/",
-    icon: "gamelle.svg",
-  },
-  {
     name: "Scan Facile",
     what: "A simpler scanner in French: one photo, straightened, ready to send.",
     kind: "Web",
@@ -121,13 +114,6 @@ export const apps = [
     kind: "Web",
     url: "https://hichamabd.github.io/Decote/",
     icon: "decote.svg",
-  },
-  {
-    name: "Pelican",
-    what: "Shares texts and files between your devices, through your home server.",
-    kind: "Web",
-    url: "https://hichamabd.github.io/Pelican/",
-    icon: "pelican.svg",
   },
   {
     name: "Zikr Ring",
