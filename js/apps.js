@@ -4,13 +4,6 @@
 // icon is a file in icons/apps/.
 export const apps = [
   {
-    name: "Tally",
-    what: "A private habit and accountability log.",
-    kind: "Web",
-    url: "https://hichamabd.github.io/AccountabilityTracker/",
-    icon: "tally.svg",
-  },
-  {
     name: "NaNter",
     what: "Every converter and calculator in one place.",
     kind: "Web",

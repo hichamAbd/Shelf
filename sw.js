@@ -2,7 +2,7 @@
 // at once; the saved copy is used when there is no connection.
 // The cache name starts with "shelf-" because every app on this web
 // address shares the same browser storage.
-const CACHE = "shelf-v20";
+const CACHE = "shelf-v21";
 
 const FILES = [
   "./",
@@ -14,7 +14,6 @@ const FILES = [
   "icons/icon.svg",
   "icons/icon-192.png",
   "icons/apple-touch-icon.png",
-  "icons/apps/tally.svg",
   "icons/apps/nanter.svg",
   "icons/apps/scanner.svg",
   "icons/apps/stripper.svg",
