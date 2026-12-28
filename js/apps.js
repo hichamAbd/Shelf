@@ -143,4 +143,11 @@ export const apps = [
     url: "https://github.com/hichamAbd/Calque/releases/latest",
     icon: "calque.svg",
   },
+  {
+    name: "Coffee",
+    what: "A cup by the clock that keeps your PC awake, with a timer.",
+    kind: "Windows",
+    url: "https://github.com/hichamAbd/Coffee/releases/latest",
+    icon: "coffee.svg",
+  },
 ];
