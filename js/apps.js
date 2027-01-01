@@ -116,6 +116,13 @@ export const apps = [
     icon: "decote.svg",
   },
   {
+    name: "Handout",
+    what: "The pages you've made to share, one link each, with a search bar.",
+    kind: "Web",
+    url: "https://hichamabd.github.io/Handout/",
+    icon: "handout.svg",
+  },
+  {
     name: "Zikr Ring",
     what: "The ring companion as an Android app.",
     kind: "Android",
