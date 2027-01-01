@@ -123,6 +123,13 @@ export const apps = [
     icon: "handout.svg",
   },
   {
+    name: "Nisab",
+    what: "Works out zakat step by step, with French savings plans and each school's rulings.",
+    kind: "Web",
+    url: "https://hichamabd.github.io/Nisab/",
+    icon: "nisab.svg",
+  },
+  {
     name: "Zikr Ring",
     what: "The ring companion as an Android app.",
     kind: "Android",
